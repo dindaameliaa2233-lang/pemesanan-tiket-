@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Reservasi Wisata</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h1 {
+            color: #2e7d32;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Form Reservasi Wisata</h1>
+
+<form>
+
+    <!-- Hidden -->
+    <input type="hidden" name="id_partner" value="DB2026XYZ">
+
+    <!-- Password -->
+    <label>PIN 6 Digit:</label>
+    <input type="password" name="pin" pattern="[0-9]{6}" placeholder="Masukkan 6 digit" required>
+
+    <!-- Lokasi -->
+    <label>Provinsi:</label>
+    <select required>
+        <option>Jawa Barat</option>
+        <option>DKI Jakarta</option>
+        <option>Jawa Tengah</option>
+    </select>
+
+    <label>Kota:</label>
+    <select required>
+        <option>Bandung</option>
+        <option>Lembang</option>
+        <option>Jakarta</option>
+    </select>
+
+    <label>Meeting Point:</label>
+    <select required>
+        <option>Bandara</option>
+        <option>Stasiun</option>
+        <option>Terminal</option>
+    </select>
+
+    <!-- Search -->
+    <label>Cari Destinasi:</label>
+    <input type="search" placeholder="curug pelangi">
+
+    <!-- Date & Time -->
+    <label>Tanggal Berangkat:</label>
+    <input type="date" required>
+
+    <label>Jam Kumpul:</label>
+    <input type="time" required>
+
+    <!-- Number -->
+    <label>Jumlah Peserta (1-20):</label>
+    <input type="number" min="1" max="20" required>
+
+    <!-- URL -->
+    <label>Link Media Sosial:</label>
+    <input type="url" placeholder="https://instagram.com/username">
+
+    <!-- Color -->
+    <label>Warna Kaos Grup:</label>
+    <input type="color">
+
+    <!-- Radio -->
+    <label>Metode Pembayaran:</label>
+    <input type="radio" name="bayar"> Full Payment
+    <input type="radio" name="bayar"> DP 50%
+
+    <!-- Checkbox -->
+    <label>Fasilitas Ekstra:</label>
+    <input type="checkbox"> Asuransi Perjalanan<br>
+    <input type="checkbox"> Sewa Kamera<br>
+    <input type="checkbox"> Dinner Romantis
+
+    <!-- File -->
+    <label>Upload KTP/Paspor:</label>
+    <input type="file" required>
+
+    <button type="submit">Kirim Reservasi</button>
+
+</form>
+
+</body>
+</html>
